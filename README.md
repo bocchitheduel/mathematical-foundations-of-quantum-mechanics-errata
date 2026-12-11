@@ -1,6 +1,6 @@
-# 《量子力学的数学基础》勘误
+# 《Mathematical Foundations of Quantum Mechanics》中译本勘误
 
-凌复华译本 · 26 项勘误及修订意见 · 更新日期：2026-10-22
+《量子力学的数学基础》（凌复华 译）· 26 项勘误及修订意见 · 更新日期：2026-10-22
 
 ## 页码索引
 
@@ -41,7 +41,7 @@
 
 **书名：**《量子力学的数学基础》。
 
-**原书名：** *Mathematical Foundations of Quantum Mechanics*。
+**原书名：**《Mathematical Foundations of Quantum Mechanics》。
 
 **作者与译者：**（美）约翰·冯·诺依曼著，凌复华译。
 
